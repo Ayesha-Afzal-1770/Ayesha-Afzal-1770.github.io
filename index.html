@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayesha Afzal | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&display=swap');
+        
+        body { 
+            font-family: 'Space Grotesk', sans-serif; 
+            background-color: #050505;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.1; transform: scale(0.6); }
+            50% { opacity: 1; transform: scale(1.1); }
+        }
+        .sparkle {
+            position: absolute;
+            background-color: white;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: twinkle linear infinite;
+        }
+
+        .glass { 
+            background: rgba(20, 20, 20, 0.7); 
+            backdrop-filter: blur(12px); 
+            border: 1px solid rgba(168, 85, 247, 0.2); 
+        }
+
+        .gradient-text { 
+            background: linear-gradient(to right, #a855f7, #ec4899); 
+            -webkit-background-clip: text; 
+            -webkit-text-fill-color: transparent; 
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #050505; }
+        ::-webkit-scrollbar-thumb { background: #a855f7; border-radius: 10px; }
+    </style>
+</head>
+<body class="text-slate-300 antialiased relative overflow-x-hidden min-h-screen">
+
+    <div class="fixed inset-0 w-full h-full z-0 overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center h-full w-full" 
+             style="background-image: url('https://replicate.delivery/xpbkg/O5z4uE4QyC4GJJw1vRzT1D56pM0Ue9p8S5Y2wR6m8C3gP4fE/output.png');">
+            <div class="absolute inset-0 w-full h-full backdrop-blur-3xl"></div>
+        </div>
+        <div class="absolute inset-0 bg-black/50 z-[5]"></div>
+        <div id="sparkle-container" class="absolute inset-0 z-10"></div>
+    </div>
+
+    <main class="relative z-20 pt-24 px-6 md:px-12 lg:px-20 min-h-screen">
+        
+        <header class="max-w-6xl mx-auto flex items-center justify-between py-6 glass px-8 rounded-full mb-16 shadow-2xl">
+            <div class="text-2xl font-extrabold tracking-tighter text-white">AA.</div>
+            <nav class="hidden md:flex space-x-10 text-sm font-medium uppercase tracking-widest text-slate-100">
+                <a href="#about" class="hover:text-pink-400 transition">About</a>
+                <a href="#skills" class="hover:text-pink-400 transition">Skills</a>
+                <a href="#projects" class="hover:text-pink-400 transition">Projects</a>
+                <a href="#contact" class="text-pink-400 border border-pink-400/50 px-5 py-2.5 rounded-full hover:bg-pink-400/10 transition">Contact</a>
+            </nav>
+        </header>
+
+        <section class="max-w-5xl mx-auto text-center mb-32 flex flex-col items-center justify-center min-h-[60vh] glass p-12 rounded-3xl">
+            <h2 class="text-purple-400 font-mono tracking-widest mb-6 uppercase text-base">Smart-Worker • Leader • Quick Learner</h2>
+            <h1 class="text-7xl md:text-8xl font-bold text-white tracking-tighter mb-8 leading-tight">
+                AYESHA <span class="gradient-text">AFZAL</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-slate-100 max-w-3xl mx-auto leading-relaxed">
+                BSCS Student at <span class="text-white font-semibold">Punjab University</span>. Passionate Web Developer specialized in building scalable systems and handling technical challenges under pressure.
+            </p>
+            <div class="mt-12 flex flex-col sm:flex-row justify-center gap-6">
+                <a href="#projects" class="px-10 py-5 bg-purple-600 hover:bg-pink-600 text-white font-bold rounded-full transition-all duration-300 shadow-xl shadow-purple-500/30">Explore Projects</a>
+                <a href="#about" class="px-10 py-5 glass text-white font-bold rounded-full hover:bg-white/10 transition">Learn More</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-24 max-w-5xl mx-auto mb-20 glass p-10 rounded-3xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="p-8 rounded-3xl border border-purple-500/20 bg-white/5 backdrop-blur-sm">
+                    <h3 class="text-3xl font-bold text-white mb-8 flex items-center gap-3">
+                        <i class="fa-solid fa-graduation-cap text-pink-500"></i> Education
+                    </h3>
+                    <div class="border-l-4 border-pink-500 pl-6 py-2 mb-8 relative">
+                        <h4 class="text-2xl font-semibold text-purple-300">BS in Computer Science</h4>
+                        <p class="text-slate-100 font-medium">Punjab University, Lahore</p>
+                        <p class="text-slate-500 mt-1 italic font-bold">Expected Graduation: 2028</p>
+                    </div>
+                    <div class="border-l-4 border-pink-500/50 pl-6 py-2 mb-8 relative">
+                        <h4 class="text-xl font-semibold text-purple-300">Intermediate (ICS)</h4>
+                        <p class="text-slate-100 font-medium font-bold">Superior College</p>
+                        <p class="text-pink-400 mt-1 font-bold">82% Score | 100% Scholarship</p>
+                    </div>
+                    <div class="border-l-4 border-pink-500/30 pl-6 py-2 relative">
+                        <h4 class="text-xl font-semibold text-purple-300 font-bold">Matriculation</h4>
+                        <p class="text-slate-100 font-medium font-bold">Allama Iqbal High School</p>
+                        <p class="text-pink-400 mt-1 font-bold">96% Marks</p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-3xl font-bold text-white mb-6">Strategy & Execution</h3>
+                    <p class="text-slate-200 leading-relaxed mb-8 text-lg">
+                        I believe in "smart-work"—combining technical expertise in C++ and MySQL with leadership skills to deliver efficient results. My journey as a web developer is fueled by curiosity and a commitment to solving real-world problems.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="bg-purple-900/40 text-purple-200 px-5 py-3 rounded-xl text-sm border border-purple-500/30 font-semibold tracking-wide">Leadership</span>
+                        <span class="bg-pink-900/40 text-pink-200 px-5 py-3 rounded-xl text-sm border border-pink-500/30 font-semibold tracking-wide">Pressure Handling</span>
+                        <span class="bg-blue-900/40 text-blue-200 px-5 py-3 rounded-xl text-sm border border-blue-500/30 font-semibold tracking-wide">Rapid Learning</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20 glass p-10 rounded-3xl mb-20 text-center">
+            <h2 class="text-4xl font-bold text-white mb-16">Technical <span class="text-pink-500">Skills</span></h2>
+            <div class="flex flex-wrap justify-center gap-14 text-white">
+                <div class="flex flex-col items-center group">
+                    <i class="fa-brands fa-html5 text-6xl text-orange-500 group-hover:scale-110 transition"></i>
+                    <span class="mt-4 font-bold tracking-widest text-xs uppercase">HTML5</span>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <i class="fa-brands fa-css3-alt text-6xl text-blue-500 group-hover:scale-110 transition"></i>
+                    <span class="mt-4 font-bold tracking-widest text-xs uppercase">CSS3</span>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <i class="fa-brands fa-js text-6xl text-yellow-400 group-hover:scale-110 transition"></i>
+                    <span class="mt-4 font-bold tracking-widest text-xs uppercase">JavaScript</span>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <i class="fa-solid fa-database text-6xl text-blue-400 group-hover:scale-110 transition"></i>
+                    <span class="mt-4 font-bold tracking-widest text-xs uppercase">MySQL</span>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <i class="fa-solid fa-code text-6xl text-purple-400 group-hover:scale-110 transition"></i>
+                    <span class="mt-4 font-bold tracking-widest text-xs uppercase">C++</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-24 max-w-6xl mx-auto mb-20">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-white">Project Showcase</h2>
+                <p class="text-slate-400 mt-2 italic">Detailed academic builds from Semester 2 & 3</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="glass p-10 rounded-3xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-8">
+                            <div class="w-14 h-14 bg-purple-600/20 rounded-xl flex items-center justify-center border border-purple-500/50">
+                                <i class="fa-solid fa-mobile-alt text-purple-400 text-3xl"></i>
+                            </div>
+                            <span class="text-[12px] bg-purple-500/10 text-purple-400 px-4 py-2 rounded-full border border-purple-500/20 font-bold">SEM 2</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white mb-3">Mobile Inventory System</h3>
+                        <ul class="text-slate-200 text-base space-y-4 mb-10 leading-relaxed">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-pink-500 mt-1.5 text-sm"></i> Developed a multi-level hierarchical program for retail stock.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-pink-500 mt-1.5 text-sm"></i> Dynamic filtering system for Android, iPhone, and iPad.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://github.com/Ayesha-Afzal-1770/MOBILE-INVENTORY-SYSTEM-C-/blob/main/MOBILE%20INVENTORY%20SYSTEM.cpp" target="_blank" class="w-full inline-flex items-center justify-center gap-4 text-sm font-bold text-white bg-slate-800 px-8 py-4 rounded-xl hover:bg-purple-600 transition-all">
+                            <i class="fa-brands fa-github text-xl"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass p-10 rounded-3xl transition-all duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-8">
+                            <div class="w-14 h-14 bg-pink-600/20 rounded-xl flex items-center justify-center border border-pink-500/50">
+                                <i class="fa-solid fa-database text-pink-400 text-3xl"></i>
+                            </div>
+                            <span class="text-[12px] bg-pink-500/10 text-pink-400 px-4 py-2 rounded-full border border-pink-500/20 font-bold">SEM 3</span>
+                        </div>
+                        <h3 class="text-3xl font-bold text-white mb-3">Hostel Management System</h3>
+                        <ul class="text-slate-200 text-base space-y-4 mb-10 leading-relaxed">
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-purple-500 mt-1.5 text-sm"></i> Relational database design for a female student hostel.</li>
+                            <li class="flex items-start gap-3"><i class="fa-solid fa-check text-purple-500 mt-1.5 text-sm"></i> Complex SQL queries tracking room occupancy and AC status.</li>
+                        </ul>
+                    </div>
+                    <div class="mt-auto">
+                        <a href="https://github.com/Ayesha-Afzal-1770/HOSTEL-MANAGEMENT-SYSTEM/blob/main/Hostel_Man.sql" target="_blank" class="w-full inline-flex items-center justify-center gap-4 text-sm font-bold text-white bg-slate-800 px-8 py-4 rounded-xl hover:bg-pink-600 transition-all">
+                            <i class="fa-brands fa-github text-xl"></i> View Source Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer id="contact" class="py-24 px-6 text-center border-t border-purple-500/10 glass rounded-3xl mb-12">
+            <h2 class="text-4xl font-bold text-white mb-2">Let's build something great.</h2>
+            <p class="text-slate-200 mb-10 text-xl max-w-xl mx-auto">Open for internships and web development projects.</p>
+            
+            <span class="text-4xl md:text-5xl font-bold gradient-text block mb-12">
+                ayeshaafzal1770@gmail.com
+            </span>
+
+            <div class="flex justify-center space-x-12">
+                <a href="https://github.com/Ayesha-Afzal-1770" target="_blank" class="text-slate-100 hover:text-white transition-all text-4xl hover:scale-110">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ayesha-afzal-a03228404" target="_blank" class="text-slate-100 hover:text-pink-400 transition-all text-4xl hover:scale-110">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+            </div>
+            <p class="mt-16 text-slate-500 text-[12px] uppercase tracking-widest font-bold">
+                &copy; 2026 Ayesha Afzal • Punjab University
+            </p>
+        </footer>
+
+    </main>
+
+    <script>
+        function initSparkles() {
+            const container = document.getElementById('sparkle-container');
+            for (let i = 0; i < 45; i++) {
+                const sparkle = document.createElement('div');
+                sparkle.classList.add('sparkle');
+                sparkle.style.left = Math.random() * 100 + '%';
+                sparkle.style.top = Math.random() * 100 + '%';
+                const size = Math.random() * 2 + 1; 
+                sparkle.style.width = size + 'px';
+                sparkle.style.height = size + 'px';
+                sparkle.style.animationDuration = (Math.random() * 4 + 2) + 's';
+                sparkle.style.animationDelay = Math.random() * 5 + 's';
+                container.appendChild(sparkle);
+            }
+        }
+        window.onload = initSparkles;
+    </script>
+</body>
+</html>
